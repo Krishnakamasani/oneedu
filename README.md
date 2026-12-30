@@ -2,6 +2,12 @@
 
 A comprehensive MERN stack application that provides career guidance, job matching, resume analysis, and skill gap analysis for students and professionals.
 
+## Live Demo
+
+- **Frontend:** https://oneedu-five.vercel.app/
+- **Backend API:** https://oneedu-api.vercel.app/
+- **Health Check:** `GET https://oneedu-api.vercel.app/`
+
 ## 🚀 Features
 
 ### Core Features
